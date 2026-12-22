@@ -19,7 +19,7 @@
 <div class="box">
 <strong>The short version</strong>
 <ul>
-  <li>We collect only what the app needs to work: your name, your email, and the habits and goals you add.</li>
+  <li>We collect only what the app needs to work: your sign-in details (like your name and email), the habits and goals you add, and basic server logs.</li>
   <li>We do <strong>not</strong> show ads. We do <strong>not</strong> sell or share your information for ads. We do <strong>not</strong> track you across other apps or websites.</li>
   <li>Reminders are set up on your phone only. They are not sent to our servers.</li>
   <li>Your habits and goals are private to you. This includes religious goals, like Qada (make-up) prayers.</li>
@@ -39,20 +39,26 @@
 <ul>
   <li><strong>Your email address.</strong> If you use Apple’s “Hide My Email”, we get a private relay address from Apple, not your real email.</li>
   <li><strong>Your name</strong>, if Apple or Google shares it. You can change the name shown in the app at any time.</li>
+  <li><strong>A link to your Google profile picture</strong>, if you use Google. Google sends it with your name. We do not show it or use it.</li>
   <li><strong>An account ID</strong> from Apple or Google, so we know it is you when you sign in again.</li>
 </ul>
 <p>We never see your Apple or Google password.</p>
 
 <h3>What you add to the app</h3>
 <ul>
-  <li><strong>Habits</strong>: name, icon, which days, targets (for example “8 glasses”), start date, and your daily progress.</li>
+  <li><strong>Habits</strong>: name, icon, which days, targets (for example “8 glasses”), start date, your daily progress, days you skip, and short notes you write on a day.</li>
   <li><strong>Count-down goals</strong>: name, the number left, and your progress. This includes Qada prayer goals if you add them.</li>
-  <li><strong>Settings</strong>: your time zone (so “today” is correct for you) and app settings like light or dark mode.</li>
+  <li><strong>Settings</strong>: your time zone (so “today” is correct for you).</li>
 </ul>
+
+<h3>Server logs</h3>
+<p>When the app talks to our server, our provider (Supabase) records basic technical details, like your IP address, the type of device or app, and the time. This is used to keep you signed in, keep the service safe, and fix problems. We do not use it to find out where you are.</p>
 
 <h3>Information that stays on your phone</h3>
 <ul>
   <li><strong>Reminders.</strong> Reminder times and settings are saved on your phone only. Your phone shows the reminders. We do not send them from a server.</li>
+  <li><strong>The Home Screen widget</strong> (iPhone). If you add it, it shows the names of your habits for today. The app keeps a small copy of today’s list on your phone for it. Anyone who can see your Home Screen can see those names.</li>
+  <li><strong>App settings</strong>, like light or dark mode.</li>
   <li><strong>Small app notes</strong>, like when the app last asked you for a rating, so it does not ask too often.</li>
 </ul>
 
@@ -66,7 +72,7 @@
 <ul>
   <li>No ads and no ad IDs.</li>
   <li>No tracking across other apps or websites.</li>
-  <li>No location, contacts, photos, microphone, or health data.</li>
+  <li>No exact location, contacts, photos, microphone, or health data.</li>
   <li>No analytics or crash-reporting tools from other companies, at this time. If we add one later, we will update this policy first.</li>
 </ul>
 
@@ -80,13 +86,13 @@
 <p>We do not use your information for ads, and we do not sell it.</p>
 
 <h2>4. Your religious goals are private</h2>
-<p>A goal like Qada (make-up) prayers can show your religion. We treat this as sensitive. These goals are private to your account. We do not share them with anyone, and we do not use them for anything except showing them to you. By default, reminders do not show the names of your habits or goals. They show names only if you turn on “Show names in notifications”.</p>
+<p>A goal like Qada (make-up) prayers can show your religion. We treat this as sensitive. These goals are private to your account. We do not share them with anyone, and we do not use them for anything except showing them to you. Reminders do not show the names of your habits or goals. The Home Screen widget shows habit names, but not goals.</p>
 
 <h2>5. Who we share information with</h2>
 <p>We do not sell your information. We share it only with companies that help us run the app, and only as needed:</p>
 <ul>
   <li><strong>Supabase</strong>: stores your account and your app data (our database and sign-in service).</li>
-  <li><strong>Apple and Google</strong>: for sign-in, payments (tips), and the rating popup. They follow their own privacy policies.</li>
+  <li><strong>Apple and Google</strong>: for sign-in, payments (tips), and the rating popup. On iPhone, the app also asks Apple if there is a newer version of the app. Apple and Google follow their own privacy policies.</li>
 </ul>
 <p>We may also share information if the law requires it, or to protect people’s safety or our rights.</p>
 <p>In the future, the app may let you share a habit with family or friends. That will only happen if you choose it. We will update this policy before that feature goes live.</p>
@@ -95,7 +101,7 @@
 <p>Your information is stored on servers run by Supabase. These servers may be in the United States or in other countries. When information moves between countries, we rely on the protections our providers offer, such as standard contract terms.</p>
 
 <h2>7. How long we keep it</h2>
-<p>We keep your information while you have an account. When you delete your account, we delete your account, habits, goals, and progress from our database right away. Backups made by our provider may keep a copy for a short time before they are replaced.</p>
+<p>We keep your information while you have an account. When you delete your account, we delete your account, habits, goals, and progress from our database right away. If our provider has made a backup or a server log, a copy may stay there for a short time until it is deleted or replaced.</p>
 
 <h2>8. Deleting your account</h2>
 <p>In the app, go to <strong>You → Account Settings → Delete account</strong>. This deletes your account and all your data. If you signed in with Apple, we also tell Apple to remove the app’s access to your Apple ID.</p>
@@ -108,8 +114,8 @@
 <h3>California (CCPA / CPRA)</h3>
 <p>In the last 12 months we collected these kinds of personal information:</p>
 <ul>
-  <li><strong>Identifiers</strong>: email address and account ID. Source: you, and Apple or Google when you sign in.</li>
-  <li><strong>Content you add</strong>: habit and goal names and progress. Source: you.</li>
+  <li><strong>Identifiers</strong>: name, email address, account ID, and IP address. Source: you, your device, and Apple or Google when you sign in.</li>
+  <li><strong>Content you add</strong>: habit and goal names, progress, and notes. Source: you.</li>
   <li><strong>Sensitive personal information</strong>: religious beliefs, only if you add a religious goal like Qada prayers. Source: you. We use it only to show it back to you. We do not use it to make guesses about you.</li>
 </ul>
 <p>We use this information only for the reasons in section 3, and we keep it as described in section 7. We share it only with the service providers in section 5.</p>
